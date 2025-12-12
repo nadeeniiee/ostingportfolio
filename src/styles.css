@@ -1,1 +1,91 @@
-/* You can add global styles to this file, and also import other style files */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  /* Theme Colors from your uploaded code */
+  --bg-dark: rgb(23, 27, 43);       /* Main Background */
+  --card-dark: rgb(33, 37, 52);     /* Card Background */
+  --primary-blue: rgb(47, 63, 206); /* Bright Blue Button/Accent */
+  --hover-blue: rgb(30, 45, 150);   /* Button Hover */
+  --text-white: #ffffff;
+  --text-gray: #cccccc;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--bg-dark);
+  color: var(--text-white);
+  margin: 0;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  color: var(--text-white);
+  font-weight: 700;
+}
+
+/* --- CARD STYLING --- */
+.activity-card {
+  background-color: var(--card-dark);
+  border: 1px solid rgba(47, 63, 206, 0.3); /* Subtle blue border */
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.activity-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.4);
+  border-color: var(--primary-blue);
+}
+
+.activity-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: var(--primary-blue); /* Title in accent blue */
+}
+
+.activity-desc {
+  color: var(--text-gray);
+  font-size: 0.95rem;
+  margin-bottom: 2rem;
+}
+
+/* --- BUTTON STYLING --- */
+.btn-view {
+  background-color: var(--primary-blue);
+  color: white;
+  text-decoration: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-weight: 600;
+  text-align: center;
+  display: block;
+  transition: background-color 0.2s;
+  border: none;
+  width: 100%;
+  margin-top: auto;
+}
+
+.btn-view:hover {
+  background-color: var(--hover-blue);
+  color: white;
+}
+
+/* --- GRID LAYOUT --- */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 40px;
+  padding: 20px 0;
+  width: 100%;
+}
